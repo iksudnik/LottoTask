@@ -1,0 +1,45 @@
+{
+  "sourceLanguage" : "de",
+  "strings" : {
+    "%lld" : {
+
+    },
+    "Chance 1:140 Mio." : {
+
+    },
+    "Da hat etwas nicht geklappt.\nBitte versuchen Sie es nochmal." : {
+
+    },
+    "Es liegen noch keine Ergebnisse vor" : {
+
+    },
+    "Eurozahlen" : {
+
+    },
+    "Fehler" : {
+
+    },
+    "Gewinnzahlen" : {
+
+    },
+    "Jackpot wird ermittelt" : {
+
+    },
+    "Seite erneut laden" : {
+
+    },
+    "Spiel 77" : {
+
+    },
+    "Super 6" : {
+
+    },
+    "Superzahl" : {
+
+    },
+    "Ziehungsergebnisse" : {
+
+    }
+  },
+  "version" : "1.1"
+}

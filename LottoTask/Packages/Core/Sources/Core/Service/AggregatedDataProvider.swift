@@ -7,7 +7,7 @@
 
 import Foundation
 
-public protocol AggregatedDataProviderProtocol {
+public protocol AggregatedDataProviderProtocol: Sendable {
 	func getData() async throws -> LottoAggregatedData
 }
 

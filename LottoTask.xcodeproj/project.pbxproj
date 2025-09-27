@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A5D310F12E881AC60018A4D6 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = A5D310F02E881AC60018A4D6 /* Core */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A5EB85E92E87C8C4002099E2 /* LottoTask.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LottoTask.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5D310F12E881AC60018A4D6 /* Core in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = LottoTask;
 			packageProductDependencies = (
+				A5D310F02E881AC60018A4D6 /* Core */,
 			);
 			productName = LottoTask;
 			productReference = A5EB85E92E87C8C4002099E2 /* LottoTask.app */;
@@ -99,14 +105,17 @@
 				};
 			};
 			buildConfigurationList = A5EB85E42E87C8C4002099E2 /* Build configuration list for PBXProject "LottoTask" */;
-			developmentRegion = en;
+			developmentRegion = de;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				de,
 			);
 			mainGroup = A5EB85E02E87C8C4002099E2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A5D310EF2E881AC60018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/Core" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A5EB85EA2E87C8C4002099E2 /* Products */;
 			projectDirPath = "";
@@ -197,6 +206,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -253,6 +263,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -351,6 +362,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A5D310EF2E881AC60018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = LottoTask/Packages/Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A5D310F02E881AC60018A4D6 /* Core */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Core;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A5EB85E12E87C8C4002099E2 /* Project object */;
 }

@@ -50,9 +50,7 @@ public final class LotteryAPIClient: LotteryAPI {
             decoder.dateDecodingStrategy = .custom {
 				let container = try $0.singleValueContainer()
                 let dateString = try container.decode(String.self)
-                let formatter = ISO8601DateFormatter()
-                formatter.formatOptions = [.withInternetDateTime, .withColonSeparatorInTime, .withColonSeparatorInTimeZone]
-                if let date = formatter.date(from: dateString) { return date }
+                if let date = Formatters.date(from: dateString) { return date }
                 throw DecodingError.dataCorruptedError(in: container, debugDescription: "Invalid date: \(dateString)")
             }
             return try decoder.decode(T.self, from: data)
