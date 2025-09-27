@@ -7,6 +7,7 @@
 
 
 import SwiftUI
+import Resources
 
 struct LotteriesListView: View {
 	@State private var vm = LotteriesListViewModel()
@@ -24,7 +25,7 @@ struct LotteriesListView: View {
 					lotteriesList(items: items)
 			}
 		}
-		.navigationTitle("Ziehungsergebnisse")
+		.navigationTitle(L10n.resultsTitle)
 		.task { vm.load() }
 	}
 }
@@ -45,11 +46,11 @@ private extension LotteriesListView {
 
 	var errorView: some View {
 		ContentUnavailableView {
-			Label("Fehler", systemImage: "exclamationmark.triangle")
+			Label(L10n.errorTitle, systemImage: "exclamationmark.triangle")
 		} description: {
-			Text("Da hat etwas nicht geklappt.\nBitte versuchen Sie es nochmal.")
+			Text(L10n.errorGenericMessage)
 		} actions: {
-			Button("Seite erneut laden") {
+			Button(L10n.retryButton) {
 				vm.load(force: true)
 			}
 			.buttonStyle(.borderedProminent)

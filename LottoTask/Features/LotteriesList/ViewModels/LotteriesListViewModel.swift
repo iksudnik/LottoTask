@@ -9,6 +9,7 @@
 import Foundation
 import Observation
 import Core
+import Resources
 
 @Observable
 final class LotteriesListViewModel {
@@ -46,7 +47,7 @@ final class LotteriesListViewModel {
 		data.items
 			.compactMap { item in
 				let jackpotText = item.jackpot.flatMap { Formatters.jackpotString(for: $0) }
-									?? String(localized: "Jackpot wird ermittelt")
+									?? L10n.jackpotPending
 
 				let dateText = item.lastDrawDate.map(Formatters.fullDateString(for:)) ?? "-"
 

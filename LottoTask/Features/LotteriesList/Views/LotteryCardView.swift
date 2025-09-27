@@ -7,6 +7,7 @@
 
 import SwiftUI
 import Core
+import DesignSystem
 
 struct LotteryCardView: View {
 	let vm: LotteryCardViewModel

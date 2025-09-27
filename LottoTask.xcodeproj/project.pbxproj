@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		A5D310F12E881AC60018A4D6 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = A5D310F02E881AC60018A4D6 /* Core */; };
+		A5D311112E8882E60018A4D6 /* Resources in Frameworks */ = {isa = PBXBuildFile; productRef = A5D311102E8882E60018A4D6 /* Resources */; };
+		A5D311172E888B500018A4D6 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = A5D311162E888B500018A4D6 /* DesignSystem */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +21,8 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Packages/Core,
+				Packages/DesignSystem,
+				Packages/Resources,
 			);
 			target = A5EB85E82E87C8C4002099E2 /* LottoTask */;
 		};
@@ -40,6 +44,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5D311172E888B500018A4D6 /* DesignSystem in Frameworks */,
+				A5D311112E8882E60018A4D6 /* Resources in Frameworks */,
 				A5D310F12E881AC60018A4D6 /* Core in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -84,6 +90,8 @@
 			name = LottoTask;
 			packageProductDependencies = (
 				A5D310F02E881AC60018A4D6 /* Core */,
+				A5D311102E8882E60018A4D6 /* Resources */,
+				A5D311162E888B500018A4D6 /* DesignSystem */,
 			);
 			productName = LottoTask;
 			productReference = A5EB85E92E87C8C4002099E2 /* LottoTask.app */;
@@ -115,6 +123,8 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				A5D310EF2E881AC60018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/Core" */,
+				A5D3110F2E8882E60018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/Resources" */,
+				A5D311152E888B500018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/DesignSystem" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A5EB85EA2E87C8C4002099E2 /* Products */;
@@ -368,12 +378,28 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = LottoTask/Packages/Core;
 		};
+		A5D3110F2E8882E60018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/Resources" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = LottoTask/Packages/Resources;
+		};
+		A5D311152E888B500018A4D6 /* XCLocalSwiftPackageReference "LottoTask/Packages/DesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = LottoTask/Packages/DesignSystem;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		A5D310F02E881AC60018A4D6 /* Core */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Core;
+		};
+		A5D311102E8882E60018A4D6 /* Resources */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Resources;
+		};
+		A5D311162E888B500018A4D6 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

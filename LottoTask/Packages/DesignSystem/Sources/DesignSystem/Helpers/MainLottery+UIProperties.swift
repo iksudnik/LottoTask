@@ -7,6 +7,7 @@
 
 import Core
 import SwiftUI
+import Resources
 
 public extension MainLottery {
 	var title: String {
@@ -17,38 +18,38 @@ public extension MainLottery {
 	}
 
 	var chanceText: String {
-		String(localized: "Chance 1:140 Mio.") // Just hardcoded for now
+		L10n.chance // Just hardcoded for now
 	}
 
 	var mainNumbersLabel: String {
-		String(localized: "Gewinnzahlen")
+		L10n.winningNumbers
 	}
 
 	var extraNumbersLabel: String {
 		switch self {
-			case .sixOutOf49: String(localized: "Superzahl")
-			case .eurojackpot: String(localized: "Eurozahlen")
+			case .sixOutOf49: L10n.superNumber
+			case .eurojackpot: L10n.euroNumbers
 		}
 	}
 
 	var logo: ImageResource {
 		switch self {
-			case .sixOutOf49: .sixAus49BigLogo
-			case .eurojackpot: .eurojackpotBigLogo
+			case .sixOutOf49: Assets.sixAus49BigLogo
+			case .eurojackpot: Assets.eurojackpotBigLogo
 		}
 	}
 
 	var mainColor: Color {
 		switch self {
-			case .sixOutOf49: Color(.sixAus49Main)
-			case .eurojackpot: .black
+			case .sixOutOf49: Assets.sixAus49Main
+			case .eurojackpot: Assets.eurojackpotMain
 		}
 	}
 
 	var backgroundColor: Color {
 		switch self {
-			case .sixOutOf49: Color(.sixAus49Background)
-			case .eurojackpot: Color(.eurojackpotBackground)
+			case .sixOutOf49: Assets.sixAus49Background
+			case .eurojackpot: Assets.eurojackpotBackground
 		}
 	}
 }

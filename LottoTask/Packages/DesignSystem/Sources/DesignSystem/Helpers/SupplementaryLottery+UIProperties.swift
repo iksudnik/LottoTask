@@ -7,12 +7,13 @@
 
 import Foundation
 import Core
+import Resources
 
 public extension SupplementaryLottery {
 	var title: String {
 		switch self {
-			case .spiel77: String(localized: "Spiel 77")
-			case .super6: String(localized: "Super 6")
+			case .spiel77: L10n.spiel77
+			case .super6: L10n.super6
 		}
 	}
 }
