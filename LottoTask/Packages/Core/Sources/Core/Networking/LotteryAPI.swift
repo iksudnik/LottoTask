@@ -23,7 +23,7 @@ public enum APIError: Error, LocalizedError {
 	}
 }
 
-public protocol LotteryAPI {
+public protocol LotteryAPI: Sendable {
 	func fetchMain(_ lotteries: [MainLottery]) async throws -> [MainLotteryResultsDTO]
 	func fetchSupplementary(_ lotteries: [SupplementaryLottery]) async throws -> [SupplementaryLotteryResultsDTO]
 }

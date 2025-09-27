@@ -20,6 +20,7 @@ public struct MainLastDrawDTO: Decodable, Hashable {
 }
 
 public struct MainNextDrawDTO: Decodable, Hashable {
+	public let drawDateUtc: Date?
 	public let jackpot: MainJackpotDTO?
 }
 

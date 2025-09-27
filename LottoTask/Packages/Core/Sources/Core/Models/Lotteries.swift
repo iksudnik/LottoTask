@@ -7,12 +7,12 @@
 
 import Foundation
 
-public enum MainLottery: String, Codable, Hashable {
+public enum MainLottery: String, CaseIterable, Codable, Hashable, Sendable {
 	case sixOutOf49 = "6aus49"
 	case eurojackpot = "eurojackpot"
 }
 
-public enum SupplementaryLottery: String, Codable, Hashable {
+public enum SupplementaryLottery: String, Codable, Hashable, Sendable {
 	case spiel77 = "spiel77"
 	case super6  = "super6"
 }
