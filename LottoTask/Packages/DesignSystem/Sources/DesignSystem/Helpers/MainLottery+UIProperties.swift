@@ -39,6 +39,13 @@ public extension MainLottery {
 		}
 	}
 
+	var smallLogo: ImageResource {
+		switch self {
+			case .sixOutOf49: Assets.sixAus49SmallLogo
+			case .eurojackpot: Assets.eurojackpotSmallLogo
+		}
+	}
+
 	var mainColor: Color {
 		switch self {
 			case .sixOutOf49: Assets.sixAus49Main

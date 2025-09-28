@@ -22,6 +22,12 @@
     "Jackpot wird ermittelt" : {
 
     },
+    "Letzte Zahlen und nächste Ziehung." : {
+      "extractionState" : "manual"
+    },
+    "Nächste Ziehung:" : {
+      "extractionState" : "manual"
+    },
     "Seite erneut laden" : {
 
     },

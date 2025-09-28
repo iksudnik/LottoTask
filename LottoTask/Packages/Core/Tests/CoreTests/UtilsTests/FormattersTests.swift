@@ -39,6 +39,19 @@ final class FormattersTests: XCTestCase {
 		XCTAssertEqual(result, "Samstag, 27. September 2025")
 	}
 
+	func test_relativeDateString_in3Days() {
+		// Given
+		let base = Date(timeIntervalSince1970: 0)
+		let target = base.addingTimeInterval(3 * 24 * 3600)
+
+		// When
+		let result = Formatters.relativeDateString(for: target, relativeTo: base)
+
+		// Then
+		XCTAssertNotNil(result)
+		XCTAssertEqual("in 3 Tagen", result)
+	}
+
 	// MARK: - Currency formatting
 
 	func test_jackpotString_EUR_deDE_NoFractions() {
@@ -63,5 +76,22 @@ final class FormattersTests: XCTestCase {
 		// Then
 		XCTAssertNotNil(formatted)
 		XCTAssertEqual(formatted, "12.345 $")
+	}
+
+	func test_jackpotShortString_Millions_TrimsDot() {
+		let jackpot = Jackpot(amount: 18_000_000, currency: "EUR")
+		let short = Formatters.jackpotShortString(for: jackpot)
+		XCTAssertEqual(short, "18 Mio")
+	}
+
+	func test_shortDateString() throws {
+		var comps = DateComponents()
+		comps.year = 2025
+		comps.month = 9
+		comps.day = 26
+		comps.hour = 12
+		let date = Calendar(identifier: .gregorian).date(from: comps)!
+		let result = Formatters.shortDateString(for: date)
+		XCTAssertEqual(result, "Fr., 26.09.2025")
 	}
 }

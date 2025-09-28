@@ -18,11 +18,21 @@ public struct LottoAggregatedData: Sendable, Equatable {
 public struct Jackpot: Sendable, Equatable {
 	public let amount: Decimal
 	public let currency: String
+
+	public init(amount: Decimal, currency: String) {
+		self.amount = amount
+		self.currency = currency
+	}
 }
 
 public struct SupplementaryResults: Sendable, Equatable {
 	public let lottery: SupplementaryLottery
 	public let numbers: [Int]
+
+	public init(lottery: SupplementaryLottery, numbers: [Int]) {
+		self.lottery = lottery
+		self.numbers = numbers
+	}
 }
 
 public struct LottoItem: Sendable, Equatable, Identifiable {

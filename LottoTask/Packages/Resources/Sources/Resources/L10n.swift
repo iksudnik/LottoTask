@@ -45,4 +45,12 @@ public enum L10n {
 	public static var resultsTitle: String {
 		String(localized: "Ziehungsergebnisse")
 	}
+
+	public static var nextDraw: String {
+		String(localized: .nächsteZiehung)
+	}
+
+	public static var widgetDescription: String {
+		String(localized: .letzteZahlenUndNächsteZiehung)
+	}
 }

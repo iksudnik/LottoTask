@@ -10,13 +10,53 @@
 		A5D310F12E881AC60018A4D6 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = A5D310F02E881AC60018A4D6 /* Core */; };
 		A5D311112E8882E60018A4D6 /* Resources in Frameworks */ = {isa = PBXBuildFile; productRef = A5D311102E8882E60018A4D6 /* Resources */; };
 		A5D311172E888B500018A4D6 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = A5D311162E888B500018A4D6 /* DesignSystem */; };
+		A5D311222E8926B80018A4D6 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5D311212E8926B80018A4D6 /* WidgetKit.framework */; };
+		A5D311242E8926B80018A4D6 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5D311232E8926B80018A4D6 /* SwiftUI.framework */; };
+		A5D3112F2E8926B90018A4D6 /* LottoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A5D3111F2E8926B80018A4D6 /* LottoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A5D311382E8928170018A4D6 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = A5D311372E8928170018A4D6 /* Core */; };
+		A5D3113A2E8928210018A4D6 /* Resources in Frameworks */ = {isa = PBXBuildFile; productRef = A5D311392E8928210018A4D6 /* Resources */; };
+		A5D3113C2E89282C0018A4D6 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = A5D3113B2E89282C0018A4D6 /* DesignSystem */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		A5D3112D2E8926B90018A4D6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A5EB85E12E87C8C4002099E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A5D3111E2E8926B80018A4D6;
+			remoteInfo = LottoWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A5D311342E8926B90018A4D6 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A5D3112F2E8926B90018A4D6 /* LottoWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		A5D3111F2E8926B80018A4D6 /* LottoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LottoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5D311212E8926B80018A4D6 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A5D311232E8926B80018A4D6 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		A5EB85E92E87C8C4002099E2 /* LottoTask.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LottoTask.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A5D311332E8926B90018A4D6 /* Exceptions for "LottoWidget" folder in "LottoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A5D3111E2E8926B80018A4D6 /* LottoWidgetExtension */;
+		};
 		A5EB85F82E87C949002099E2 /* Exceptions for "LottoTask" folder in "LottoTask" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -29,6 +69,14 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A5D311252E8926B80018A4D6 /* LottoWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A5D311332E8926B90018A4D6 /* Exceptions for "LottoWidget" folder in "LottoWidgetExtension" target */,
+			);
+			path = LottoWidget;
+			sourceTree = "<group>";
+		};
 		A5EB85EB2E87C8C4002099E2 /* LottoTask */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -40,6 +88,18 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A5D3111C2E8926B80018A4D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5D3113C2E89282C0018A4D6 /* DesignSystem in Frameworks */,
+				A5D3113A2E8928210018A4D6 /* Resources in Frameworks */,
+				A5D311242E8926B80018A4D6 /* SwiftUI.framework in Frameworks */,
+				A5D311222E8926B80018A4D6 /* WidgetKit.framework in Frameworks */,
+				A5D311382E8928170018A4D6 /* Core in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A5EB85E62E87C8C4002099E2 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -53,10 +113,21 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A5D311202E8926B80018A4D6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A5D311212E8926B80018A4D6 /* WidgetKit.framework */,
+				A5D311232E8926B80018A4D6 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		A5EB85E02E87C8C4002099E2 = {
 			isa = PBXGroup;
 			children = (
 				A5EB85EB2E87C8C4002099E2 /* LottoTask */,
+				A5D311252E8926B80018A4D6 /* LottoWidget */,
+				A5D311202E8926B80018A4D6 /* Frameworks */,
 				A5EB85EA2E87C8C4002099E2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -65,6 +136,7 @@
 			isa = PBXGroup;
 			children = (
 				A5EB85E92E87C8C4002099E2 /* LottoTask.app */,
+				A5D3111F2E8926B80018A4D6 /* LottoWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -72,6 +144,31 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A5D3111E2E8926B80018A4D6 /* LottoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5D311302E8926B90018A4D6 /* Build configuration list for PBXNativeTarget "LottoWidgetExtension" */;
+			buildPhases = (
+				A5D3111B2E8926B80018A4D6 /* Sources */,
+				A5D3111C2E8926B80018A4D6 /* Frameworks */,
+				A5D3111D2E8926B80018A4D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A5D311252E8926B80018A4D6 /* LottoWidget */,
+			);
+			name = LottoWidgetExtension;
+			packageProductDependencies = (
+				A5D311372E8928170018A4D6 /* Core */,
+				A5D311392E8928210018A4D6 /* Resources */,
+				A5D3113B2E89282C0018A4D6 /* DesignSystem */,
+			);
+			productName = LottoWidgetExtension;
+			productReference = A5D3111F2E8926B80018A4D6 /* LottoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		A5EB85E82E87C8C4002099E2 /* LottoTask */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A5EB85F42E87C8C4002099E2 /* Build configuration list for PBXNativeTarget "LottoTask" */;
@@ -79,10 +176,12 @@
 				A5EB85E52E87C8C4002099E2 /* Sources */,
 				A5EB85E62E87C8C4002099E2 /* Frameworks */,
 				A5EB85E72E87C8C4002099E2 /* Resources */,
+				A5D311342E8926B90018A4D6 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A5D3112E2E8926B90018A4D6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A5EB85EB2E87C8C4002099E2 /* LottoTask */,
@@ -107,6 +206,9 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					A5D3111E2E8926B80018A4D6 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
 					A5EB85E82E87C8C4002099E2 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
@@ -132,11 +234,19 @@
 			projectRoot = "";
 			targets = (
 				A5EB85E82E87C8C4002099E2 /* LottoTask */,
+				A5D3111E2E8926B80018A4D6 /* LottoWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		A5D3111D2E8926B80018A4D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A5EB85E72E87C8C4002099E2 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -147,6 +257,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A5D3111B2E8926B80018A4D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A5EB85E52E87C8C4002099E2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -156,7 +273,75 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A5D3112E2E8926B90018A4D6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A5D3111E2E8926B80018A4D6 /* LottoWidgetExtension */;
+			targetProxy = A5D3112D2E8926B90018A4D6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		A5D311312E8926B90018A4D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LottoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LottoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ik.sudnik.LottoTask.LottoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A5D311322E8926B90018A4D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LottoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LottoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ik.sudnik.LottoTask.LottoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		A5EB85F22E87C8C4002099E2 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -209,7 +394,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -267,7 +452,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -283,6 +468,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
@@ -319,6 +505,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
@@ -353,6 +540,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A5D311302E8926B90018A4D6 /* Build configuration list for PBXNativeTarget "LottoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5D311312E8926B90018A4D6 /* Debug */,
+				A5D311322E8926B90018A4D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A5EB85E42E87C8C4002099E2 /* Build configuration list for PBXProject "LottoTask" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -398,6 +594,18 @@
 			productName = Resources;
 		};
 		A5D311162E888B500018A4D6 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+		A5D311372E8928170018A4D6 /* Core */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Core;
+		};
+		A5D311392E8928210018A4D6 /* Resources */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Resources;
+		};
+		A5D3113B2E89282C0018A4D6 /* DesignSystem */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = DesignSystem;
 		};
