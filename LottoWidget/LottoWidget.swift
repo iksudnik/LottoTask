@@ -22,9 +22,10 @@ struct LottoWidget: Widget {
 	}
 }
 
-
+#if DEBUG
 #Preview(as: .systemLarge) {
 	LottoWidget()
 } timeline: {
 	LottoWidgetEntry.placeholder
 }
+#endif

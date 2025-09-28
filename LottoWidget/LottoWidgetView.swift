@@ -43,7 +43,11 @@ private struct LotteryView: View {
 			VStack(alignment: .leading, spacing: 0) {
 				header
 
-				numbers
+				VStack(alignment: .leading) {
+					dateText
+
+					numbers
+				}
 
 				Spacer()
 
@@ -103,15 +107,35 @@ private struct LotteryView: View {
 		.padding(.bottom, item.supplementaryResults.isEmpty ? 16 : 10)
 	}
 
+	@ViewBuilder
+	private var dateText: some View {
+		if let dateString = item.lastDrawDate.flatMap({ Formatters.shortDateString(for: $0) }) {
+			Text(dateString)
+				.font(.system(size: 12, weight: .semibold))
+				.foregroundStyle(.secondary)
+		}
+	}
+
+	@ViewBuilder
 	private var numbers: some View {
-		let dateString = item.lastDrawDate.flatMap { Formatters.shortDateString(for: $0) } ?? ""
-		return NumbersView(
-			mainNumbers: item.mainNumbers,
-			extraNumbers: item.extraNumbers,
-			mainLabel: dateString,
-			extraLabel: "",
-			showLabels: !dateString.isEmpty
-		)
+		if !item.mainNumbers.isEmpty {
+			NumbersView(
+				mainNumbers: item.mainNumbers,
+				extraNumbers: item.extraNumbers,
+				mainLabel: "",
+				extraLabel: "",
+				showLabels: false
+			)
+		} else {
+			Text(L10n.noMainNumbers)
+				.font(.system(size: 14))
+				.foregroundStyle(.primary)
+				.padding(.horizontal, 12)
+				.frame(height: 32)
+				.background(
+					Capsule().fill(Color(.systemGray4))
+				)
+		}
 	}
 
 	@ViewBuilder

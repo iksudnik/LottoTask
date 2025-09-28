@@ -122,10 +122,11 @@ struct LotteryCardView: View {
 	}
 }
 
-
+#if DEBUG
 #Preview {
 	LotteryCardView(
 		vm: LotteryCardViewModel.sampleSixOutOf49
 	)
 	.padding()
 }
+#endif

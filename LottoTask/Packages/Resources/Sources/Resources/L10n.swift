@@ -53,4 +53,8 @@ public enum L10n {
 	public static var widgetDescription: String {
 		String(localized: .letzteZahlenUndNächsteZiehung)
 	}
+
+	public static var noMainNumbers: String {
+		String(localized: .zahlenWerdenErmittelt)
+	}
 }

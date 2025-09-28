@@ -40,6 +40,9 @@
     "Superzahl" : {
 
     },
+    "Zahlen werden ermittelt" : {
+      "extractionState" : "manual"
+    },
     "Ziehungsergebnisse" : {
 
     }
