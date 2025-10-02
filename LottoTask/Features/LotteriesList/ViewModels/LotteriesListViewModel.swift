@@ -23,28 +23,45 @@ final class LotteriesListViewModel {
 	var state: State = .idle
 	private let provider: AggregatedDataProviderProtocol
 
+	private var loadTask: Task<Void, Never>?
+
 	init(provider: AggregatedDataProviderProtocol = AggregatedDataProvider()) {
 		self.provider = provider
 	}
 
 	func load(force: Bool = false) {
-		if !force, case .loaded = state { return }
+		// avoid duplicate loads; allow force to cancel the current one
+		if let currentTask = loadTask {
+			if force {
+				currentTask.cancel()
+			} else {
+				return
+			}
+		}
+
 		state = .loading
 		let provider = self.provider
 
-		Task { @MainActor in
+		loadTask = Task { [weak self] in
+			defer { self?.loadTask = nil }
 			do {
 				let data = try await provider.getData()
-				let cards = map(data)
-				state = .loaded(cards)
+				let cards = data.toCardViewModels()
+
+				try Task.checkCancellation()
+				self?.state = .loaded(cards)
+			} catch is CancellationError {
+				// silently ignore: a new load has started
 			} catch {
-				state = .failed(error.localizedDescription)
+				self?.state = .failed(error.localizedDescription)
 			}
 		}
 	}
+}
 
-	private func map(_ data: LottoAggregatedData) -> [LotteryCardViewModel] {
-		data.items
+private extension LottoAggregatedData {
+	func toCardViewModels() -> [LotteryCardViewModel] {
+		return items
 			.compactMap { item in
 				let jackpotText = item.jackpot.flatMap { Formatters.jackpotString(for: $0) }
 									?? L10n.jackpotPending

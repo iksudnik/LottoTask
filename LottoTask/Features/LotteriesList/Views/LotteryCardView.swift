@@ -8,6 +8,7 @@
 import SwiftUI
 import Core
 import DesignSystem
+import Resources
 
 struct LotteryCardView: View {
 	let vm: LotteryCardViewModel
@@ -117,7 +118,7 @@ struct LotteryCardView: View {
 	}
 
 	private var noResultsText: some View {
-		Text("Es liegen noch keine Ergebnisse vor")
+		Text(L10n.noResultsMessage)
 			.font(.system(size: 12))
 	}
 }
